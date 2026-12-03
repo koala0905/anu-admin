@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "github-models": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "GitHub Models",
+      "options": {
+        "baseURL": "https://github.ai",
+        "apiKey": "ghp_你的GitHub_Token",
+      },
+      "models": {
+        "openai/gpt-4o": {
+          "name": "GPT-4o (GitHub Free)",
+        },
+        "deepseek/DeepSeek-R1": {
+          "name": "DeepSeek R1 (GitHub Free)",
+        },
+      },
+    },
+  },
+  "permission": {
+    "read": {
+      "*": "allow",
+      ".env": "deny",
+      ".env.*": "deny",
+      ".env.example": "allow",
+      "*.env": "deny",
+    },
+    "edit": {
+      ".env": "deny",
+      ".env.*": "deny",
+      ".env.example": "allow",
+      "*.env": "deny",
+    },
+  },
+}
