@@ -68,7 +68,7 @@ export default async function RootLayout({
             } as CSSProperties
           }
         >
-          <AppSidebar variant="inset" />
+          <AppSidebar name={session.name || ""} email={session.email || ""} variant="inset" />
           <SidebarInset>
             <SiteHeader />
             <div className="@container/main flex flex-1 flex-col gap-2">
