@@ -3,6 +3,7 @@
 import * as React from "react"
 import Link from "next/link"
 import {
+  AppWindow,
   BarChart3Icon,
   LayoutDashboardIcon,
   PackageIcon,
@@ -43,6 +44,11 @@ const data = {
       title: "Users",
       url: "/users",
       icon: <UsersIcon />,
+    },
+    {
+      title: "Clients",
+      url: "/clients",
+      icon: <AppWindow className="h-4 w-4" />,
     },
     {
       title: "Orders",
